@@ -1,0 +1,6 @@
+{
+  "model": "gpt-5-nano",
+  "static_dir": ["data"],
+  "state_dir": ["state"],
+  "output_dir": ["output"]
+}

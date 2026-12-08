@@ -1,0 +1,778 @@
+{
+  "Arsenal": {
+    "name_en": "Arsenal",
+    "name_zh": "兵工廠",
+    "short": "ARS",
+    "budget_range": [
+      140,
+      220
+    ],
+    "style_en": "High-pressing possession team that loves corner kicks, sharp wing play, and dramatic late winners.",
+    "style_zh": "高位逼搶控球流，最愛靠角球和邊路突破絕殺對手。",
+    "players": [
+      {
+        "name_en": "David Raya",
+        "name_zh": "拉亞",
+        "role": "GK",
+        "icon": "🧤",
+        "trait_en": "Brave sweeper-keeper who catches crosses and launches fast counters.",
+        "trait_zh": "勇敢的出擊型門將，接高空球超穩還能直接長傳反擊。"
+      },
+      {
+        "name_en": "Kepa Arrizabalaga",
+        "name_zh": "凱帕",
+        "role": "GK",
+        "icon": "🧤",
+        "trait_en": "Backup keeper with big-game penalty confidence.",
+        "trait_zh": "替補門將，撲點球很有自信（偶爾不想被換下場）。"
+      },
+      {
+        "name_en": "William Saliba",
+        "name_zh": "薩利巴",
+        "role": "DEF",
+        "icon": "🧱",
+        "trait_en": "Calm Rolls-Royce center-back who rarely breaks a sweat.",
+        "trait_zh": "冷靜如勞斯萊斯的中衛，防守幾乎不流汗。"
+      },
+      {
+        "name_en": "Gabriel Magalhaes",
+        "name_zh": "加布里埃爾",
+        "role": "DEF",
+        "icon": "🧱",
+        "trait_en": "Fierce defender who turns every corner kick into a goal threat.",
+        "trait_zh": "鐵血中衛，每次角球都像前鋒一樣搶點頭槌。"
+      },
+      {
+        "name_en": "Ben White",
+        "name_zh": "本懷特",
+        "role": "DEF",
+        "icon": "🛡️",
+        "trait_en": "Cool right-back who loves overlapping runs and winding up opponents.",
+        "trait_zh": "淡定右後衛，最愛套邊插上順便搞對手心態。"
+      },
+      {
+        "name_en": "Jurrien Timber",
+        "name_zh": "廷伯",
+        "role": "DEF",
+        "icon": "🛡️",
+        "trait_en": "Versatile full-back who glides past presses effortlessly.",
+        "trait_zh": "全能邊衛，帶球擺脫逼搶超輕鬆。"
+      },
+      {
+        "name_en": "Riccardo Calafiori",
+        "name_zh": "卡拉菲奧里",
+        "role": "DEF",
+        "icon": "🛡️",
+        "trait_en": "Stylish left-back who pops up in midfield like a surprise striker.",
+        "trait_zh": "帥氣左後衛，踢一踢常突然衝進禁區當奇兵。"
+      },
+      {
+        "name_en": "Declan Rice",
+        "name_zh": "賴斯 (大米)",
+        "role": "MID",
+        "icon": "⚙️",
+        "trait_en": "Relentless midfield engine who wins every tackle and scores thunderbolts.",
+        "trait_zh": "中場永動機，攔截超強還能轟世界波。"
+      },
+      {
+        "name_en": "Martin Odegaard",
+        "name_zh": "厄德高 (小隊長)",
+        "role": "MID",
+        "icon": "🪄",
+        "trait_en": "Creative captain who threads impossible through-balls.",
+        "trait_zh": "創造力滿滿的隊長，總能送出神仙直塞球。"
+      },
+      {
+        "name_en": "Martin Zubimendi",
+        "name_zh": "蘇比門迪",
+        "role": "MID",
+        "icon": "🧠",
+        "trait_en": "Tempo-setting deep midfielder who keeps the whole team calm.",
+        "trait_zh": "節奏大師，在後腰位置幫全隊穩住陣腳。"
+      },
+      {
+        "name_en": "Bruno Guimaraes",
+        "name_zh": "吉馬良斯",
+        "role": "MID",
+        "icon": "⚙️",
+        "trait_en": "Fiery box-to-box midfielder who never stops fighting for the ball.",
+        "trait_zh": "拼勁十足的全能中場，每球必爭。"
+      },
+      {
+        "name_en": "Eberechi Eze",
+        "name_zh": "埃澤",
+        "role": "MID",
+        "icon": "🪄",
+        "trait_en": "Silky dribbler who glides through tight spaces with ease.",
+        "trait_zh": "盤帶絲滑的中場魔術師，最愛在人縫中鑽。"
+      },
+      {
+        "name_en": "Bukayo Saka",
+        "name_zh": "薩卡",
+        "role": "FWD",
+        "icon": "🪽",
+        "trait_en": "Star right-winger; unstoppable cutting inside, sometimes accused of diving.",
+        "trait_zh": "王牌右翼鋒，內切射門超無解（偶爾被裁判盯上假摔）。"
+      },
+      {
+        "name_en": "Viktor Gyokeres",
+        "name_zh": "哲凱賴什",
+        "role": "FWD",
+        "icon": "🎯",
+        "trait_en": "Powerhouse striker who bullies defenders and smashes shots on sight.",
+        "trait_zh": "坦克級中鋒，專門撞飛後衛起腳爆射。"
+      },
+      {
+        "name_en": "Kai Havertz",
+        "name_zh": "哈弗茨",
+        "role": "FWD",
+        "icon": "🎯",
+        "trait_en": "Tall, clever forward who pops up in weird spots to score clutch goals.",
+        "trait_zh": "高大聰明的前鋒，總在奇怪的位置撿漏進關鍵球。"
+      }
+    ],
+    "strength": 80
+  },
+  "Real Madrid": {
+    "name_en": "Real Madrid",
+    "name_zh": "皇家馬德里",
+    "short": "RMA",
+    "budget_range": [
+      240,
+      340
+    ],
+    "style_en": "Galactico chaos: pure superstar power, 90th-minute comebacks, and zero fear.",
+    "style_zh": "銀河戰艦玄學流：球星個人能力爆表，最愛第90分鐘逆轉絕殺。",
+    "players": [
+      {
+        "name_en": "Thibaut Courtois",
+        "name_zh": "庫爾圖瓦",
+        "role": "GK",
+        "icon": "🧤",
+        "trait_en": "Giant Belgian wall who saves shots that look already in.",
+        "trait_zh": "兩米長城門神，專撲必進之球。"
+      },
+      {
+        "name_en": "Trent Alexander-Arnold",
+        "name_zh": "阿諾德 (太子)",
+        "role": "DEF",
+        "icon": "🛡️",
+        "trait_en": "Right-back whose crosses land on a dime from 50 yards away.",
+        "trait_zh": "傳中大師，50碼長傳精準到像裝了GPS。"
+      },
+      {
+        "name_en": "Sergio Ramos",
+        "name_zh": "拉莫斯 (水爺)",
+        "role": "DEF",
+        "icon": "🧱",
+        "trait_en": "Fearless veteran defender; scores headers and collects cards for fun.",
+        "trait_zh": "鐵血隊長，擅長絕平頭槌順便收集紅黃牌。"
+      },
+      {
+        "name_en": "Antonio Rudiger",
+        "name_zh": "呂迪格",
+        "role": "DEF",
+        "icon": "🧱",
+        "trait_en": "Chaotic, sprint-obsessed center-back who intimidates strikers.",
+        "trait_zh": "高抬腿狂奔中衛，靠氣勢就能嚇壞前鋒。"
+      },
+      {
+        "name_en": "Toni Kroos",
+        "name_zh": "克羅斯 (寬哥)",
+        "role": "MID",
+        "icon": "🧠",
+        "trait_en": "Passing sniper with 99% accuracy and zero panic.",
+        "trait_zh": "傳球狙擊手，傳球成功率99%且永遠不慌。"
+      },
+      {
+        "name_en": "Luka Modric",
+        "name_zh": "莫德里奇 (魔笛)",
+        "role": "MID",
+        "icon": "🪄",
+        "trait_en": "Ageless midfield magician with outside-of-the-boot passes.",
+        "trait_zh": "不老魔笛，外腳背傳球出神入化。"
+      },
+      {
+        "name_en": "Zinedine Zidane",
+        "name_zh": "席丹 (齊祖)",
+        "role": "MID",
+        "icon": "🪄",
+        "trait_en": "Legendary playmaker who turns defenders into statues with roulette turns.",
+        "trait_zh": "馬賽迴旋宗師，一轉身就能把後衛晃成木頭人。"
+      },
+      {
+        "name_en": "Jude Bellingham",
+        "name_zh": "貝靈漢",
+        "role": "MID",
+        "icon": "⚙️",
+        "trait_en": "Clutch attacking midfielder who arrives late in the box to score.",
+        "trait_zh": "大心臟全能中場，後排插上進球超穩定。"
+      },
+      {
+        "name_en": "Arda Guler",
+        "name_zh": "居萊爾",
+        "role": "MID",
+        "icon": "🪄",
+        "trait_en": "Wonderkid playmaker with a wand of a left foot.",
+        "trait_zh": "土耳其天才少年，左腳像魔法棒一樣。"
+      },
+      {
+        "name_en": "Vinicius Junior",
+        "name_zh": "維尼修斯 (小熊)",
+        "role": "FWD",
+        "icon": "🪽",
+        "trait_en": "Electric left-winger who leaves full-backs dizzy.",
+        "trait_zh": "閃電左翼鋒，邊路爆破把右後衛晃到頭暈。"
+      },
+      {
+        "name_en": "Kylian Mbappe",
+        "name_zh": "姆巴佩 (龜龜)",
+        "role": "FWD",
+        "icon": "⚡",
+        "trait_en": "Rocket-speed forward who finishes counter-attacks in three seconds.",
+        "trait_zh": "超跑級速度前鋒，三秒就能跑完反擊射門。"
+      },
+      {
+        "name_en": "Cristiano Ronaldo",
+        "name_zh": "C羅",
+        "role": "FWD",
+        "icon": "🎯",
+        "trait_en": "Ultimate goal machine obsessed with headers, free kicks, and SIUUU.",
+        "trait_zh": "進球機器，執著於倒掛金鉤、電梯球跟SIUUU慶祝。"
+      }
+    ],
+    "strength": 92
+  },
+  "Barcelona": {
+    "name_en": "Barcelona",
+    "name_zh": "巴塞隆納",
+    "short": "BAR",
+    "budget_range": [
+      120,
+      220
+    ],
+    "style_en": "Tiki-taka flair with the legendary MSN reunion plus teenage prodigies.",
+    "style_zh": "華麗傳控搭配MSN傳奇重聚與天才少年，進攻像在跳舞。",
+    "players": [
+      {
+        "name_en": "Marc-Andre ter Stegen",
+        "name_zh": "特爾施特根 (小獅子)",
+        "role": "GK",
+        "icon": "🧤",
+        "trait_en": "Calm ball-playing keeper who starts attacks from his own box.",
+        "trait_zh": "腳法細膩的門將，從禁區就開始組織傳控。"
+      },
+      {
+        "name_en": "Ronald Araujo",
+        "name_zh": "阿勞霍",
+        "role": "DEF",
+        "icon": "🧱",
+        "trait_en": "Physical powerhouse defender built for last-ditch tackles.",
+        "trait_zh": "身體素質炸裂的中衛，專做極限鏟斷。"
+      },
+      {
+        "name_en": "Pau Cubarsi",
+        "name_zh": "庫巴西",
+        "role": "DEF",
+        "icon": "🛡️",
+        "trait_en": "Teenage center-back who passes like a veteran midfielder.",
+        "trait_zh": "少年老成的中衛，出球像十年老將一樣穩。"
+      },
+      {
+        "name_en": "Jules Kounde",
+        "name_zh": "孔德",
+        "role": "DEF",
+        "icon": "🛡️",
+        "trait_en": "Athletic right-back who locks down speedy wingers.",
+        "trait_zh": "穿搭達人兼防守鐵閘，單防邊鋒超穩。"
+      },
+      {
+        "name_en": "Pedri",
+        "name_zh": "佩德里",
+        "role": "MID",
+        "icon": "🧠",
+        "trait_en": "Silky controller who never loses the ball even in a phone booth.",
+        "trait_zh": "中場節拍器，在電話亭裡被包夾都不會掉球。"
+      },
+      {
+        "name_en": "Gavi",
+        "name_zh": "加維",
+        "role": "MID",
+        "icon": "⚙️",
+        "trait_en": "Fearless pressing terrier who tackles anything that moves.",
+        "trait_zh": "拼命三郎，只要會動的東西他都敢用頭去搶。"
+      },
+      {
+        "name_en": "Lamine Yamal",
+        "name_zh": "亞馬爾",
+        "role": "FWD",
+        "icon": "🪽",
+        "trait_en": "Young phenom with lethal curlers on the right wing.",
+        "trait_zh": "超新星右翼，左腳兜射弧線球超致命。"
+      },
+      {
+        "name_en": "Lionel Messi",
+        "name_zh": "梅西 (球王)",
+        "role": "FWD",
+        "icon": "🪄",
+        "trait_en": "The GOAT; walks around quietly, then dribbles four players and scores.",
+        "trait_zh": "散步型球王，看似在發呆，下一秒連過四人進球。"
+      },
+      {
+        "name_en": "Neymar Jr",
+        "name_zh": "內馬爾 (內少)",
+        "role": "FWD",
+        "icon": "🪽",
+        "trait_en": "Showboat king with rainbow flicks, nutmegs, and dramatic tumbles.",
+        "trait_zh": "桑巴魔術師，彩虹過人超帥但被碰一下就滾三圈。"
+      },
+      {
+        "name_en": "Luis Suarez",
+        "name_zh": "蘇亞雷斯 (蘇神)",
+        "role": "FWD",
+        "icon": "🎯",
+        "trait_en": "Relentless poacher who scores impossible volleys from any angle.",
+        "trait_zh": "禁區殺手，任何怪角度都能凌空抽射破門。"
+      },
+      {
+        "name_en": "Robert Lewandowski",
+        "name_zh": "萊萬",
+        "role": "FWD",
+        "icon": "🎯",
+        "trait_en": "Clinical penalty-box predator who turns half-chances into goals.",
+        "trait_zh": "九號位教科書，半個機會就能轉化成進球。"
+      }
+    ],
+    "strength": 90
+  },
+  "Bayern": {
+    "name_en": "Bayern",
+    "name_zh": "拜仁慕尼黑",
+    "short": "BAY",
+    "budget_range": [
+      180,
+      260
+    ],
+    "style_en": "Relentless German machine powered by ruthless finishing and massive egos.",
+    "style_zh": "無情德意志戰車，火力猛、身材高大，氣場壓迫感極強。",
+    "players": [
+      {
+        "name_en": "Manuel Neuer",
+        "name_zh": "諾伊爾 (門衛)",
+        "role": "GK",
+        "icon": "🧤",
+        "trait_en": "Sweeper-keeper who practically plays as an extra midfielder.",
+        "trait_zh": "門衛始祖，經常衝到中圈幫忙防守。"
+      },
+      {
+        "name_en": "Dayot Upamecano",
+        "name_zh": "于帕梅卡諾",
+        "role": "DEF",
+        "icon": "🧱",
+        "trait_en": "Fast, strong center-back who dominates physical duels.",
+        "trait_zh": "速度力量兼具的中衛，對抗幾乎不會輸。"
+      },
+      {
+        "name_en": "Kim Min-jae",
+        "name_zh": "金玟哉",
+        "role": "DEF",
+        "icon": "🧱",
+        "trait_en": "Monster defender who wins almost every aerial battle.",
+        "trait_zh": "亞洲防線怪物，頭球爭頂統治力超強。"
+      },
+      {
+        "name_en": "Alphonso Davies",
+        "name_zh": "戴維斯 (阿芳)",
+        "role": "DEF",
+        "icon": "⚡",
+        "trait_en": "Blistering left-back who sprints past wingers like a bullet train.",
+        "trait_zh": "高鐵級左後衛，回追速度讓邊鋒絕望。"
+      },
+      {
+        "name_en": "Joshua Kimmich",
+        "name_zh": "基米希 (雞哥)",
+        "role": "MID",
+        "icon": "🧠",
+        "trait_en": "Vocal leader who whips pinpoint crosses into the box.",
+        "trait_zh": "中場指揮官，傳中精準度極高。"
+      },
+      {
+        "name_en": "Jamal Musiala",
+        "name_zh": "穆西亞拉 (斑比)",
+        "role": "MID",
+        "icon": "🪄",
+        "trait_en": "Glide-dribbler who dances through crowded defenses.",
+        "trait_zh": "小鹿斑比，在禁區人群中扭來扭去就能過人。"
+      },
+      {
+        "name_en": "Michael Olise",
+        "name_zh": "奧利塞",
+        "role": "FWD",
+        "icon": "🪽",
+        "trait_en": "Smooth left-footed winger with dangerous curlers.",
+        "trait_zh": "冷面左腳邊鋒，內切兜射又穩又狠。"
+      },
+      {
+        "name_en": "Harry Kane",
+        "name_zh": "凱恩 (大英帝星)",
+        "role": "FWD",
+        "icon": "🎯",
+        "trait_en": "Complete striker who drops deep to pass and finishes everything.",
+        "trait_zh": "全能神鋒，能回撤發牌也能左右開弓射門。"
+      },
+      {
+        "name_en": "Zlatan Ibrahimovic",
+        "name_zh": "伊布 (大奉先)",
+        "role": "FWD",
+        "icon": "🎯",
+        "trait_en": "Karate-kick striker who refers to himself in the third person.",
+        "trait_zh": "跆拳道神鋒，進球動作比武打片還誇張。"
+      }
+    ],
+    "strength": 92
+  },
+  "Liverpool": {
+    "name_en": "Liverpool",
+    "name_zh": "利物浦",
+    "short": "LIV",
+    "budget_range": [
+      170,
+      250
+    ],
+    "style_en": "Heavy-metal counter-attacks and an almost unbreakable backline.",
+    "style_zh": "重金屬搖滾反擊流，節奏超快，後防還有兩尊大神坐鎮。",
+    "players": [
+      {
+        "name_en": "Alisson Becker",
+        "name_zh": "阿利森",
+        "role": "GK",
+        "icon": "🧤",
+        "trait_en": "World-class shot-stopper famous for 1v1 saves.",
+        "trait_zh": "單刀守護神，一對一幾乎撲不倒他。"
+      },
+      {
+        "name_en": "Virgil van Dijk",
+        "name_zh": "范戴克 (VVD)",
+        "role": "DEF",
+        "icon": "🧱",
+        "trait_en": "Towering captain who commands the entire defense.",
+        "trait_zh": "防線定海神針，幾乎沒人能過掉他。"
+      },
+      {
+        "name_en": "Paolo Maldini",
+        "name_zh": "馬爾蒂尼 (馬隊)",
+        "role": "DEF",
+        "icon": "🧱",
+        "trait_en": "Italian defensive icon who reads plays five seconds before they happen.",
+        "trait_zh": "義大利防守藝術大師，預判比對手快五秒。"
+      },
+      {
+        "name_en": "Andy Robertson",
+        "name_zh": "羅伯遜 (蘿蔔)",
+        "role": "DEF",
+        "icon": "🛡️",
+        "trait_en": "Nonstop left-back who whips in dangerous crosses all match.",
+        "trait_zh": "跑不死的左後衛，整場都在瘋狂傳中。"
+      },
+      {
+        "name_en": "Alexis Mac Allister",
+        "name_zh": "麥卡利斯特 (麥卡)",
+        "role": "MID",
+        "icon": "🧠",
+        "trait_en": "Smart, tough midfielder who controls tempo and hits long shots.",
+        "trait_zh": "聰明又硬朗的阿根廷中場，遠射超有威脅。"
+      },
+      {
+        "name_en": "Dominik Szoboszlai",
+        "name_zh": "索博斯洛伊",
+        "role": "MID",
+        "icon": "⚙️",
+        "trait_en": "Powerhouse runner with a cannon of a right foot.",
+        "trait_zh": "帥氣重砲手，跑動範圍超大還能轟出遠射。"
+      },
+      {
+        "name_en": "Ryan Gravenberch",
+        "name_zh": "赫拉芬貝赫",
+        "role": "MID",
+        "icon": "⚙️",
+        "trait_en": "Tall, smooth dribbler who carries the ball out of pressure.",
+        "trait_zh": "長腿推進器，轉身帶球擺脫超優雅。"
+      },
+      {
+        "name_en": "Mohamed Salah",
+        "name_zh": "薩拉赫 (法老)",
+        "role": "FWD",
+        "icon": "🪽",
+        "trait_en": "Egyptian King; cuts inside off the right wing for signature curlers.",
+        "trait_zh": "埃及法老，右路內切左腳弧線球是招牌殺招。"
+      },
+      {
+        "name_en": "Hugo Ekitike",
+        "name_zh": "埃基蒂克",
+        "role": "FWD",
+        "icon": "⚡",
+        "trait_en": "Lanky, tricky forward who stretches defenses with sharp runs.",
+        "trait_zh": "靈活長腿前鋒，擅長反越位衝刺。"
+      }
+    ],
+    "strength": 87
+  },
+  "ManCity": {
+    "name_en": "ManCity",
+    "name_zh": "曼城 (藍月亮)",
+    "short": "MCI",
+    "budget_range": [
+      230,
+      320
+    ],
+    "style_en": "Robotic ball control with a viral Viking striker waiting in the box.",
+    "style_zh": "精密機器人傳控流，控球率70%然後餵球給禁區魔人。",
+    "players": [
+      {
+        "name_en": "Ederson",
+        "name_zh": "艾德森",
+        "role": "GK",
+        "icon": "🧤",
+        "trait_en": "Goalkeeper with long-ball passing better than most midfielders.",
+        "trait_zh": "門將皮爾洛，大腳長傳準到可以直接助攻。"
+      },
+      {
+        "name_en": "Ruben Dias",
+        "name_zh": "迪亞斯",
+        "role": "DEF",
+        "icon": "🧱",
+        "trait_en": "Loud defensive organizer who blocks shots with his body.",
+        "trait_zh": "後防大聲公指揮官，用身體堵槍眼專家。"
+      },
+      {
+        "name_en": "Josko Gvardiol",
+        "name_zh": "格瓦迪奧爾",
+        "role": "DEF",
+        "icon": "🛡️",
+        "trait_en": "Modern defender who bombs forward and smashes long goals.",
+        "trait_zh": "帶刀後衛，常衝上去轟世界波。"
+      },
+      {
+        "name_en": "John Stones",
+        "name_zh": "斯通斯 (石頭)",
+        "role": "DEF",
+        "icon": "🛡️",
+        "trait_en": "Calm defender who steps smoothly into midfield.",
+        "trait_zh": "能踢中衛也能客串後腰的冷靜大師。"
+      },
+      {
+        "name_en": "Rodri",
+        "name_zh": "羅德里 (世一腰)",
+        "role": "MID",
+        "icon": "🧠",
+        "trait_en": "Unbeatable midfield anchor who never panics and hits clutch screamers.",
+        "trait_zh": "中場定心丸，有他在球隊幾乎不會輸。"
+      },
+      {
+        "name_en": "Kevin De Bruyne",
+        "name_zh": "德布勞內 (丁丁)",
+        "role": "MID",
+        "icon": "🪄",
+        "trait_en": "Assist machine who bends crosses around defenders.",
+        "trait_zh": "助攻機器，傳球弧線能繞過所有後衛。"
+      },
+      {
+        "name_en": "Phil Foden",
+        "name_zh": "福登 (太子)",
+        "role": "MID",
+        "icon": "🪄",
+        "trait_en": "Quick-footed playmaker who turns sharply between the lines.",
+        "trait_zh": "靈動小個子，在禁區邊緣轉身射門超快。"
+      },
+      {
+        "name_en": "Jeremy Doku",
+        "name_zh": "多庫",
+        "role": "FWD",
+        "icon": "🪽",
+        "trait_en": "Pure 1v1 chaos winger who attempts ten dribbles a game.",
+        "trait_zh": "純粹過人狂魔，一場比賽要單挑後衛十次。"
+      },
+      {
+        "name_en": "Erling Haaland",
+        "name_zh": "哈蘭德 (魔人布歐)",
+        "role": "FWD",
+        "icon": "🎯",
+        "trait_en": "Goal-scoring cyborg and viral TikTok star who thrives on hype.",
+        "trait_zh": "進球機器人兼TikTok網紅，在禁區根本撞不倒。"
+      }
+    ],
+    "strength": 88
+  },
+  "ManUnited": {
+    "name_en": "ManUnited",
+    "name_zh": "曼聯 (紅魔)",
+    "short": "MUN",
+    "budget_range": [
+      160,
+      240
+    ],
+    "style_en": "Unpredictable drama: Hollywood crosses, chaotic defending, and sudden comebacks.",
+    "style_zh": "流量之王劇本流：防守讓人心臟驟停，但隨時能踢出熱血逆轉。",
+    "players": [
+      {
+        "name_en": "Andre Onana",
+        "name_zh": "奧納納",
+        "role": "GK",
+        "icon": "🧤",
+        "trait_en": "Flashy keeper capable of miracle saves and heart-stopping risks.",
+        "trait_zh": "高風險高回報門將，常神撲也常讓球迷嚇出冷汗。"
+      },
+      {
+        "name_en": "Matthijs de Ligt",
+        "name_zh": "德里赫特",
+        "role": "DEF",
+        "icon": "🧱",
+        "trait_en": "Aggressive center-back who loves big tackles and headers.",
+        "trait_zh": "硬派中衛，頭球跟身體對抗很猛。"
+      },
+      {
+        "name_en": "Lisandro Martinez",
+        "name_zh": "利桑德羅 (屠夫)",
+        "role": "DEF",
+        "icon": "🧱",
+        "trait_en": "Fierce warrior defender who plays like he is 6'4\".",
+        "trait_zh": "阿根廷屠夫，身高不高但氣勢像兩米高。"
+      },
+      {
+        "name_en": "Leny Yoro",
+        "name_zh": "約羅",
+        "role": "DEF",
+        "icon": "🛡️",
+        "trait_en": "Quick young center-back with great recovery speed.",
+        "trait_zh": "年輕高速中衛，補位速度很快。"
+      },
+      {
+        "name_en": "Casemiro",
+        "name_zh": "卡塞米羅 (胖虎)",
+        "role": "MID",
+        "icon": "⚙️",
+        "trait_en": "Veteran destroyer who breaks up counters and scores headers.",
+        "trait_zh": "老練掃蕩型後腰，經驗豐富但有時跟不上快節奏。"
+      },
+      {
+        "name_en": "Kobbie Mainoo",
+        "name_zh": "梅努",
+        "role": "MID",
+        "icon": "🧠",
+        "trait_en": "Cool-headed teenager who glides away from tackles.",
+        "trait_zh": "冷靜小將，在人堆中控球超老練。"
+      },
+      {
+        "name_en": "Bruno Fernandes",
+        "name_zh": "B費",
+        "role": "MID",
+        "icon": "🪄",
+        "trait_en": "High-risk chance creator who tries killer passes every minute.",
+        "trait_zh": "大核B費，每分鐘都在嘗試高難度直塞球（順便攤手抱怨）。"
+      },
+      {
+        "name_en": "David Beckham",
+        "name_zh": "貝克漢 (小貝)",
+        "role": "MID",
+        "icon": "🪽",
+        "trait_en": "Set-piece legend with pinpoint crosses—unless he partied too late.",
+        "trait_zh": "圓月彎刀傳奇，自由球跟傳中無敵（只要昨晚沒跑趴）。"
+      },
+      {
+        "name_en": "Matheus Cunha",
+        "name_zh": "庫尼亞",
+        "role": "FWD",
+        "icon": "🎯",
+        "trait_en": "Direct, energetic forward who loves driving at defenders.",
+        "trait_zh": "直接狂野的前鋒，拿到球就往禁區衝。"
+      }
+    ],
+    "strength": 72
+  },
+  "Chelsea": {
+    "name_en": "Chelsea",
+    "name_zh": "切爾西 (藍軍)",
+    "short": "CHE",
+    "budget_range": [
+      180,
+      270
+    ],
+    "style_en": "Young, flashy, and always ready to spend absurd money on another winger.",
+    "style_zh": "青春風暴土豪流，永遠在買新邊鋒，進攻天賦滿出來。",
+    "players": [
+      {
+        "name_en": "Robert Sanchez",
+        "name_zh": "桑切斯",
+        "role": "GK",
+        "icon": "🧤",
+        "trait_en": "Athletic shot-stopper with unpredictable distribution.",
+        "trait_zh": "反應超快的門將，但開大腳有時讓人緊張。"
+      },
+      {
+        "name_en": "Reece James",
+        "name_zh": "里斯詹姆斯",
+        "role": "DEF",
+        "icon": "🛡️",
+        "trait_en": "Powerful right-back with rocket crosses when fit.",
+        "trait_zh": "健康時是世界級右邊衛，身體素質跟傳中都頂尖。"
+      },
+      {
+        "name_en": "Levi Colwill",
+        "name_zh": "科爾威爾",
+        "role": "DEF",
+        "icon": "🧱",
+        "trait_en": "Left-footed defender who pings crisp passes forward.",
+        "trait_zh": "左腳出球中衛，長傳發起進攻很穩。"
+      },
+      {
+        "name_en": "Malo Gusto",
+        "name_zh": "古斯托",
+        "role": "DEF",
+        "icon": "🛡️",
+        "trait_en": "Speedy full-back who overlaps constantly.",
+        "trait_zh": "高速邊衛，上下奔跑體力條無限。"
+      },
+      {
+        "name_en": "Moises Caicedo",
+        "name_zh": "凱塞多",
+        "role": "MID",
+        "icon": "⚙️",
+        "trait_en": "Ball-winning machine who covers every blade of grass.",
+        "trait_zh": "中場掃蕩機器，全場每根草皮都被他踩過。"
+      },
+      {
+        "name_en": "Enzo Fernandez",
+        "name_zh": "恩佐",
+        "role": "MID",
+        "icon": "🧠",
+        "trait_en": "Deep playmaker who switches play effortlessly.",
+        "trait_zh": "世界盃最佳新人中場，長傳調度超輕鬆。"
+      },
+      {
+        "name_en": "Cole Palmer",
+        "name_zh": "帕爾默 (冷面)",
+        "role": "MID",
+        "icon": "🪄",
+        "trait_en": "Ice-cold finisher who makes tough goals look effortless.",
+        "trait_zh": "冷麵殺手，進球永遠一臉淡定搓手手。"
+      },
+      {
+        "name_en": "Estevao",
+        "name_zh": "埃斯特旺 (小梅西)",
+        "role": "FWD",
+        "icon": "🪽",
+        "trait_en": "Fearless Brazilian teenager with dazzling footwork.",
+        "trait_zh": "巴西天才少年，盤帶花俏又敢射門。"
+      },
+      {
+        "name_en": "Pedro Neto",
+        "name_zh": "內托",
+        "role": "FWD",
+        "icon": "⚡",
+        "trait_en": "Explosive counter-attacking winger with rapid pace.",
+        "trait_zh": "反擊超跑邊鋒，啟動速度極快。"
+      }
+    ],
+    "strength": 82
+  }
+}
